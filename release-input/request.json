@@ -1,34 +1,34 @@
 {
-  "mode": "publish",
+  "schema": 1,
+  "notes": "修正原版5.6.7.6更新失敗：角色布局辨識現在支援原版新舊兩種POE2配置，保留新版原始數值，未知或混合配置仍會中止安裝並保留目前版本。保留POE1、POE2角色讀取、隊伍下拉選單、貼身跟隨、戰亂開關及原版更新通知。已通過7572個方法JIT、新舊配置及本機模擬指標鏈、5.6.7.1回歸、16項隊伍/選單與34項安裝/還原測試；實際遊戲功能仍需使用者確認。朋友開啟PoeBGFriendsUpdater.exe即可更新，Role、INI、勞工設定及功能開關保留；第一次安裝請下載完整朋友ZIP。",
   "assets": [
     {
-      "size": 6622893,
-      "sha256": "bf182f56772c021a7f8d20d80eebb90cd934bed32d556c8ca36ca9c56d4ebf1a",
-      "name": "PoeBG-friends-autoupdate-2026.12.10.1.zip"
+      "size": 6792030,
+      "name": "PoeBG-friends-autoupdate-2026.12.12.1.zip",
+      "sha256": "46be3232d72d90ca0b735d695f89f8c05a6423d5561930d0c06aa8f49db5d91e"
     },
     {
-      "size": 6621297,
-      "sha256": "f1262e99fa412f159427852ec371b62ad75bc9b452e8f3b17208ebd452ca5ea0",
-      "name": "PoeBG-maintenance.zip"
+      "size": 6790437,
+      "name": "PoeBG-maintenance.zip",
+      "sha256": "6d8b731548a2ce0328245b6dc01ba829a5c0ef3e0752ce21253ab3ab6b11b4e6"
     },
     {
       "size": 13221,
-      "sha256": "754f681f1c5eb75dad60cd83ee0ae065c299e546cf6e706b3f6d7bb1e499ceef",
-      "name": "PoeBG-update-log-collector-1.1.0.zip"
+      "name": "PoeBG-update-log-collector-1.1.0.zip",
+      "sha256": "754f681f1c5eb75dad60cd83ee0ae065c299e546cf6e706b3f6d7bb1e499ceef"
     },
     {
-      "size": 14732,
-      "sha256": "836a984ba866dad1b824639757afb634bdfa835df86595ebc778143b1c443320",
-      "name": "update.json"
+      "size": 14744,
+      "name": "update.json",
+      "sha256": "9a17a16bc7e3aeeb6f85d6cd74a2746c29e7f7b4ee4cc0fbcdf471f1afe21e4e"
     },
     {
       "size": 384,
-      "sha256": "f017eb177a3cfa8e813060686bf6fb5f1f627c7f211a85c6b6542c613090a82b",
-      "name": "update.sig"
+      "name": "update.sig",
+      "sha256": "59e58a038bef6c9eee7b8d795880dc22b57d3866527040c3760a0fef4041f393"
     }
   ],
-  "schema": 1,
-  "version": "2026.12.10.1",
-  "notes": "新增主人名稱隊伍下拉選單：展開時重新讀取隊員，選取後回填原本跟隨欄位，無需手動輸入。未組隊、讀取失敗或隊員離開時，不會自動改成跟隨另一人；選擇後仍請按原本的儲存設定。已通過16項隊伍/選單測試、34項安裝/還原測試及既有核心回歸；使用者已確認實際隊員名單與跟隨正常。Role、INI、勞工設定及功能開關保留。核心仍為5.6.5.3，本次未升級官方5.6.7.1。舊朋友自動更新版請開啟PoeBGFriendsUpdater.exe；第一次安裝請下載完整朋友ZIP。另附紀錄收集工具1.1.0。",
-  "title": "隊伍跟隨下拉選單 — 維護版 2026.12.10.1"
+  "title": "PoeBG 5.6.7.6 相容修復 — 維護版 2026.12.12.1",
+  "version": "2026.12.12.1",
+  "mode": "publish"
 }
