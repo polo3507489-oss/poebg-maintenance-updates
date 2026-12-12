@@ -1,378 +1,382 @@
 {
-  "version": "2026.12.12.1",
-  "schema": 1,
   "package": "PoeBG-maintenance.zip",
-  "size": 6790437,
+  "version": "2026.12.12.2",
+  "schema": 1,
   "files": [
     {
-      "path": "使用說明.txt",
-      "sha256": "75b003ae8f11af55c4833f2afc3e6987deb7897289da01fc3f85799151a59200"
+      "sha256": "a940bf791e3e4b0c5f445266917ac24c3ad99850372f59fa0bc30e83b1362bbe",
+      "path": "使用說明.txt"
     },
     {
-      "path": "PoeBG-更新紀錄收集.exe",
-      "sha256": "2d43411dc8769dde0943994acf306c58c562427b45eb472412a47c035072db04"
+      "sha256": "d416049d1814ca60ceae29b3669630d9287406c78e66709cba3aa1b8a4b6b3b1",
+      "path": "PoeBG-更新紀錄收集.exe"
     },
     {
-      "path": "PoeBG.exe",
-      "sha256": "5b42ed4378d428a204c692108ebc3f304b43fb39f143eb15e4f82ad178b12bc6"
+      "sha256": "f49137fd691c4552e07da440fe67563eab84ef2c785aa5ffdd6a4d845d5bf4cc",
+      "path": "PoeBG.exe"
     },
     {
-      "path": "PoeBGFriendsUpdater.exe",
-      "sha256": "34576417009bbcda4b6a5624e8672a1ba7ef6567cbddb220ddfc73bacc7eac7d"
+      "sha256": "d8d9be1d1916354fda0867d73990b3b57359159bfe6c289c18294e966c8b7bda",
+      "path": "PoeBGFriendsUpdater.exe"
     },
     {
-      "path": "PoeBGUpdateGuard.exe",
-      "sha256": "6bdd14715fdb644f3541e45c98b456972ef67215b0208d5994068376f81a5b1d"
+      "sha256": "38f021e52df1f51adacadca894a0c7f653d1b1bd47d30fe6f8d1d397d5c1af6a",
+      "path": "PoeBGUpdateGuard.exe"
     },
     {
-      "path": "Updater.exe",
-      "sha256": "fed06615674510e66362605bfb114272a7259fbdbd06c11eb07364eefaa30219"
+      "sha256": "fed06615674510e66362605bfb114272a7259fbdbd06c11eb07364eefaa30219",
+      "path": "Updater.exe"
     },
     {
-      "path": "WebView2Loader.dll",
-      "sha256": "a9a09232c25805323d4cfb3fc8f545a190a9c8a99c93262ea99d0b88df99ec90"
+      "sha256": "a9a09232c25805323d4cfb3fc8f545a190a9c8a99c93262ea99d0b88df99ec90",
+      "path": "WebView2Loader.dll"
     },
     {
-      "path": "Affix/Cards.data",
-      "sha256": "bcfeda3c29a20498162bec3fab4ae4ee55aae8f0e8b045c17c06fdaf6e091240"
+      "sha256": "bcfeda3c29a20498162bec3fab4ae4ee55aae8f0e8b045c17c06fdaf6e091240",
+      "path": "Affix/Cards.data"
     },
     {
-      "path": "Affix/ItemAffix-Backup.txt",
-      "sha256": "d8a6cc3dc1a25d60540ca226c6b5c225ba78ab966843be1b0091bb16bcb6b559"
+      "sha256": "d8a6cc3dc1a25d60540ca226c6b5c225ba78ab966843be1b0091bb16bcb6b559",
+      "path": "Affix/ItemAffix-Backup.txt"
     },
     {
-      "path": "Affix/ItemAffix-en.txt",
-      "sha256": "560b8a974b47aac1d8c32f06088cf41fd4344d3ae7388446e1aadc687ad7af39"
+      "sha256": "560b8a974b47aac1d8c32f06088cf41fd4344d3ae7388446e1aadc687ad7af39",
+      "path": "Affix/ItemAffix-en.txt"
     },
     {
-      "path": "Affix/ItemAffix-tmp.txt",
-      "sha256": "94b93b8c1dd40c05b9f1e21bab333175f2f6e4ab1913b3c0ecd836797ea92576"
+      "sha256": "94b93b8c1dd40c05b9f1e21bab333175f2f6e4ab1913b3c0ecd836797ea92576",
+      "path": "Affix/ItemAffix-tmp.txt"
     },
     {
-      "path": "Affix/ItemAffix.txt",
-      "sha256": "a0a3bf08119840bc46d4460ed35f2b17c994f2b39b64820fc8dc84d34968769d"
+      "sha256": "a0a3bf08119840bc46d4460ed35f2b17c994f2b39b64820fc8dc84d34968769d",
+      "path": "Affix/ItemAffix.txt"
     },
     {
-      "path": "Affix/ItemAffix2-Backup.txt",
-      "sha256": "b7bcd863c4b4522140cc3406c2bfea596b8c858e7b1e20919599d2ad33e37e15"
+      "sha256": "b7bcd863c4b4522140cc3406c2bfea596b8c858e7b1e20919599d2ad33e37e15",
+      "path": "Affix/ItemAffix2-Backup.txt"
     },
     {
-      "path": "Affix/ItemAffix2-en.txt",
-      "sha256": "d975497882b12efd9e582bd08fd4da31aa4b7a36045b866f3a874e52f75506ec"
+      "sha256": "d975497882b12efd9e582bd08fd4da31aa4b7a36045b866f3a874e52f75506ec",
+      "path": "Affix/ItemAffix2-en.txt"
     },
     {
-      "path": "Affix/ItemAffix2.txt",
-      "sha256": "79d74d9ca9c9587738cad4281aba1a3d0788ac22e1c695abe2a718c08a886d37"
+      "sha256": "79d74d9ca9c9587738cad4281aba1a3d0788ac22e1c695abe2a718c08a886d37",
+      "path": "Affix/ItemAffix2.txt"
     },
     {
-      "path": "Lib/Microsoft.Web.WebView2.Core.dll",
-      "sha256": "958efdb7f13a6d1f3079756c96956cc96cf713ae46fa085c8b1e7f44316a4f7e"
+      "sha256": "958efdb7f13a6d1f3079756c96956cc96cf713ae46fa085c8b1e7f44316a4f7e",
+      "path": "Lib/Microsoft.Web.WebView2.Core.dll"
     },
     {
-      "path": "Lib/Microsoft.Web.WebView2.WinForms.dll",
-      "sha256": "a7b8be525030f19d9e88c6e684bca053dc7a3b080c31c3d9428f7438e7b6768f"
+      "sha256": "a7b8be525030f19d9e88c6e684bca053dc7a3b080c31c3d9428f7438e7b6768f",
+      "path": "Lib/Microsoft.Web.WebView2.WinForms.dll"
     },
     {
-      "path": "Lib/Newtonsoft.Json.dll",
-      "sha256": "3598cccad5b535fea6f93662107a4183bfd6167bf1d0f80260436093edc2e3af"
+      "sha256": "3598cccad5b535fea6f93662107a4183bfd6167bf1d0f80260436093edc2e3af",
+      "path": "Lib/Newtonsoft.Json.dll"
     },
     {
-      "path": "Lib/PoeBG.MemoryReadSupport.dll",
-      "sha256": "76e358e3bd98da183fa8d4fb16fe38605c97f7744aff6d905c38ff7eabbdb1ba"
+      "sha256": "f5c33b6076e2a2d33b91edeea6ca607bcffb8ba9deedab0e83612a3dbb277a23",
+      "path": "Lib/PoeBG.MemoryReadSupport.dll"
     },
     {
-      "path": "Lib/PoeBG.PartyFollowSupport.dll",
-      "sha256": "db1b7ea0727bab7910be5d47e977551ad6ee0a09d6e2d123bcf36d46aea17c09"
+      "sha256": "e6124f186ad086411557e85d8ef06ad432c9a1763ca074150f6292f564ee32d9",
+      "path": "Lib/PoeBG.PartyFollowSupport.dll"
     },
     {
-      "path": "Lib/PoeBG.UpdateSupport.dll",
-      "sha256": "b66e7169d5522467080e9ed47d1dcce0f420f632b4f67615b9dc6baae31eb930"
+      "sha256": "8937d94e9d9deb3b0c95dee3446a630bd929e30b9b2037df469e63c3d5c03526",
+      "path": "Lib/PoeBG.UpdateSupport.dll"
     },
     {
-      "path": "Lib/SharpDX.Direct2D1.dll",
-      "sha256": "9f4b5e240cb42ce903082f81633bba0c781c1e684fd5903bc3915e3805b5e83e"
+      "sha256": "9f4b5e240cb42ce903082f81633bba0c781c1e684fd5903bc3915e3805b5e83e",
+      "path": "Lib/SharpDX.Direct2D1.dll"
     },
     {
-      "path": "Lib/SharpDX.dll",
-      "sha256": "a0af255ea4b09a8cdb995b8c6fd1075e46f098e23c2351c974e6ded9b8b620cf"
+      "sha256": "a0af255ea4b09a8cdb995b8c6fd1075e46f098e23c2351c974e6ded9b8b620cf",
+      "path": "Lib/SharpDX.dll"
     },
     {
-      "path": "Lib/SharpDX.DXGI.dll",
-      "sha256": "bc0243134c93c55ea105d0e9c2a43b6030e973290d0a061cf3a61986a2268a88"
+      "sha256": "bc0243134c93c55ea105d0e9c2a43b6030e973290d0a061cf3a61986a2268a88",
+      "path": "Lib/SharpDX.DXGI.dll"
     },
     {
-      "path": "Lib/SharpDX.Mathematics.dll",
-      "sha256": "4c9615496970ea84320e2a6e99f8fb828e3c7790384df5585d93fc368885d94e"
+      "sha256": "4c9615496970ea84320e2a6e99f8fb828e3c7790384df5585d93fc368885d94e",
+      "path": "Lib/SharpDX.Mathematics.dll"
     },
     {
-      "path": "Lib/WebView2Loader.dll",
-      "sha256": "462b36fd1be6ca9f7563466a89e57c41ef4a4def3e0a84fa885d203aea4a3aaf"
+      "sha256": "462b36fd1be6ca9f7563466a89e57c41ef4a4def3e0a84fa885d203aea4a3aaf",
+      "path": "Lib/WebView2Loader.dll"
     },
     {
-      "path": "PoeBG-maintenance/dnlib-LICENSE.txt",
-      "sha256": "ca38b47f5ec8b884d20d42a82b680e100df4edb4a5b45639349fcf2780651a16"
+      "sha256": "ca38b47f5ec8b884d20d42a82b680e100df4edb4a5b45639349fcf2780651a16",
+      "path": "PoeBG-maintenance/dnlib-LICENSE.txt"
     },
     {
-      "path": "PoeBG-maintenance/dnlib.dll",
-      "sha256": "97ef5328d1d1703924c48d9cd1d45b7227fe3836e116dcded623b6a0dbd52c23"
+      "sha256": "97ef5328d1d1703924c48d9cd1d45b7227fe3836e116dcded623b6a0dbd52c23",
+      "path": "PoeBG-maintenance/dnlib.dll"
     },
     {
-      "path": "PoeBG-maintenance/Patch.exe",
-      "sha256": "a063328c7f36944a6ddc552ecd4b5db486a8cab8998908e1900e171a6f3ffba4"
+      "sha256": "8f37b890475e07a4fb250ac03142bf84563bd5407aefa448416b8867143a85ce",
+      "path": "PoeBG-maintenance/Patch.exe"
     },
     {
-      "path": "PoeBG-maintenance/PoeBG.MemoryReadSupport.dll",
-      "sha256": "76e358e3bd98da183fa8d4fb16fe38605c97f7744aff6d905c38ff7eabbdb1ba"
+      "sha256": "f5c33b6076e2a2d33b91edeea6ca607bcffb8ba9deedab0e83612a3dbb277a23",
+      "path": "PoeBG-maintenance/PoeBG.MemoryReadSupport.dll"
     },
     {
-      "path": "PoeBG-maintenance/PoeBG.PartyFollowSupport.dll",
-      "sha256": "db1b7ea0727bab7910be5d47e977551ad6ee0a09d6e2d123bcf36d46aea17c09"
+      "sha256": "e6124f186ad086411557e85d8ef06ad432c9a1763ca074150f6292f564ee32d9",
+      "path": "PoeBG-maintenance/PoeBG.PartyFollowSupport.dll"
     },
     {
-      "path": "PoeBG-maintenance/PoeBG.UpdateSupport.dll",
-      "sha256": "b66e7169d5522467080e9ed47d1dcce0f420f632b4f67615b9dc6baae31eb930"
+      "sha256": "8937d94e9d9deb3b0c95dee3446a630bd929e30b9b2037df469e63c3d5c03526",
+      "path": "PoeBG-maintenance/PoeBG.UpdateSupport.dll"
     },
     {
-      "path": "PoeBG-maintenance/Verify.exe",
-      "sha256": "709df388b7cff43a95e5865d4e14edb638be7029c0b5fb9cc5b6d78ecfc66b15"
+      "sha256": "e39264423dd4f4bddc7cc09a5088d46c95ba087ad4e2437f8c535740a55db3f8",
+      "path": "PoeBG-maintenance/Verify.exe"
     },
     {
-      "path": "PoeBG-maintenance/WebView2-LICENSE.txt",
-      "sha256": "0af8f1b807512aae39c2ac1aa4d0cae65cabecb6fd554b8439a5162a0d6eca55"
+      "sha256": "0af8f1b807512aae39c2ac1aa4d0cae65cabecb6fd554b8439a5162a0d6eca55",
+      "path": "PoeBG-maintenance/WebView2-LICENSE.txt"
     },
     {
-      "path": "PoeBG-maintenance/WebView2-NOTICE.txt",
-      "sha256": "106423785c5b7eba0a8e61d1837f2132e9c828e20ad530f565d981c1df60dd90"
+      "sha256": "106423785c5b7eba0a8e61d1837f2132e9c828e20ad530f565d981c1df60dd90",
+      "path": "PoeBG-maintenance/WebView2-NOTICE.txt"
     },
     {
-      "path": "PoeBG-maintenance/reactor/0Harmony.dll",
-      "sha256": "0de0118c8f1d4408de389ca33b46d2ff7778f3a8541b430cae729ec913d899c7"
+      "sha256": "0de0118c8f1d4408de389ca33b46d2ff7778f3a8541b430cae729ec913d899c7",
+      "path": "PoeBG-maintenance/reactor/0Harmony.dll"
     },
     {
-      "path": "PoeBG-maintenance/reactor/de4dot.blocks.dll",
-      "sha256": "5802ca01941f7c3dcc8040a33fc2329cd9f6e2c191fbd20dfef3b3bc2415a505"
+      "sha256": "5802ca01941f7c3dcc8040a33fc2329cd9f6e2c191fbd20dfef3b3bc2415a505",
+      "path": "PoeBG-maintenance/reactor/de4dot.blocks.dll"
     },
     {
-      "path": "PoeBG-maintenance/reactor/dnlib.dll",
-      "sha256": "648950f725fb0320e09c52dcaf81764916df96dc62e7429ba67daea0acb784ea"
+      "sha256": "648950f725fb0320e09c52dcaf81764916df96dc62e7429ba67daea0acb784ea",
+      "path": "PoeBG-maintenance/reactor/dnlib.dll"
     },
     {
-      "path": "PoeBG-maintenance/reactor/ICSharpCode.SharpZipLib.dll",
-      "sha256": "fe33a4f464683996be9418e22c432a47722f8d8a61cb71f8f12290d73c3418fe"
+      "sha256": "fe33a4f464683996be9418e22c432a47722f8d8a61cb71f8f12290d73c3418fe",
+      "path": "PoeBG-maintenance/reactor/ICSharpCode.SharpZipLib.dll"
     },
     {
-      "path": "PoeBG-maintenance/reactor/LICENSE.txt",
-      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "path": "PoeBG-maintenance/reactor/LICENSE.txt"
     },
     {
-      "path": "PoeBG-maintenance/reactor/NETReactorSlayer.CLI.exe",
-      "sha256": "83db3f79e63997c53432564e0b1313ef236e6dbc63f9294f0f516fd9bd9bd8c0"
+      "sha256": "83db3f79e63997c53432564e0b1313ef236e6dbc63f9294f0f516fd9bd9bd8c0",
+      "path": "PoeBG-maintenance/reactor/NETReactorSlayer.CLI.exe"
     },
     {
-      "path": "PoeBG-maintenance/reactor/NETReactorSlayer.CLI.exe.config",
-      "sha256": "8f794b816176ea91ad765f5ee0e485341575fc597eb4095e2f51bb5e3c04a3bd"
+      "sha256": "8f794b816176ea91ad765f5ee0e485341575fc597eb4095e2f51bb5e3c04a3bd",
+      "path": "PoeBG-maintenance/reactor/NETReactorSlayer.CLI.exe.config"
     },
     {
-      "path": "PoeBG-maintenance/reactor/NETReactorSlayer.Core.dll",
-      "sha256": "7e87be893e72f6aa901adfff8950a5f4984cef7b741b477ea283e98544fb610d"
+      "sha256": "7e87be893e72f6aa901adfff8950a5f4984cef7b741b477ea283e98544fb610d",
+      "path": "PoeBG-maintenance/reactor/NETReactorSlayer.Core.dll"
     },
     {
-      "path": "PoeBG-maintenance/reactor/NETReactorSlayer.De4dot.dll",
-      "sha256": "f377fe4c6f1f8a689bfcfc19557a62b82c20c511eefe4b2ae971212c21bbf0c2"
+      "sha256": "f377fe4c6f1f8a689bfcfc19557a62b82c20c511eefe4b2ae971212c21bbf0c2",
+      "path": "PoeBG-maintenance/reactor/NETReactorSlayer.De4dot.dll"
     },
     {
-      "path": "PoeBG-maintenance/reactor/System.Buffers.dll",
-      "sha256": "accccfbe45d9f08ffeed9916e37b33e98c65be012cfff6e7fa7b67210ce1fefb"
+      "sha256": "accccfbe45d9f08ffeed9916e37b33e98c65be012cfff6e7fa7b67210ce1fefb",
+      "path": "PoeBG-maintenance/reactor/System.Buffers.dll"
     },
     {
-      "path": "PoeBG-maintenance/reactor/System.Memory.dll",
-      "sha256": "8e76318e8b06692abf7dab1169d27d15557f7f0a34d36af6463eff0fe21213c7"
+      "sha256": "8e76318e8b06692abf7dab1169d27d15557f7f0a34d36af6463eff0fe21213c7",
+      "path": "PoeBG-maintenance/reactor/System.Memory.dll"
     },
     {
-      "path": "PoeBG-maintenance/reactor/System.Numerics.Vectors.dll",
-      "sha256": "1d3ef8698281e7cf7371d1554afef5872b39f96c26da772210a33da041ba1183"
+      "sha256": "1d3ef8698281e7cf7371d1554afef5872b39f96c26da772210a33da041ba1183",
+      "path": "PoeBG-maintenance/reactor/System.Numerics.Vectors.dll"
     },
     {
-      "path": "PoeBG-maintenance/reactor/System.Resources.Extensions.dll",
-      "sha256": "44f80df0ac1ac8a08d5961db9ae57acc68ac35510e86ea21a1416dd7c08733a5"
+      "sha256": "44f80df0ac1ac8a08d5961db9ae57acc68ac35510e86ea21a1416dd7c08733a5",
+      "path": "PoeBG-maintenance/reactor/System.Resources.Extensions.dll"
     },
     {
-      "path": "PoeBG-maintenance/reactor/System.Runtime.CompilerServices.Unsafe.dll",
-      "sha256": "66409f670315afe8610f17a4d3a1ee52d72b6a46c544cec97544e8385f90ad74"
+      "sha256": "66409f670315afe8610f17a4d3a1ee52d72b6a46c544cec97544e8385f90ad74",
+      "path": "PoeBG-maintenance/reactor/System.Runtime.CompilerServices.Unsafe.dll"
     },
     {
-      "path": "PoeBG-maintenance/reactor/System.Threading.Tasks.Extensions.dll",
-      "sha256": "2c9cad6410e37e44fa73cccb576f418184f1ae5a0a257e165a136bdaa941a0c6"
+      "sha256": "2c9cad6410e37e44fa73cccb576f418184f1ae5a0a257e165a136bdaa941a0c6",
+      "path": "PoeBG-maintenance/reactor/System.Threading.Tasks.Extensions.dll"
     },
     {
-      "path": "PoeBG-maintenance/source/Build.ps1",
-      "sha256": "4d94b50b41cddc85ca94d79d32a5bde1e7ed8d9271295c5a786c29f874c8f19b"
+      "sha256": "c2f4b77c7646b107bbc831ab833779dbbd19ac1f46c7bacbdaba57c3596d1243",
+      "path": "PoeBG-maintenance/source/Build.ps1"
     },
     {
-      "path": "PoeBG-maintenance/source/CharacterScanPatch.cs",
-      "sha256": "c15e30bd0f44d6b8f9f223be6f7473428c807c19747b2348a33648ab612b683e"
+      "sha256": "c15e30bd0f44d6b8f9f223be6f7473428c807c19747b2348a33648ab612b683e",
+      "path": "PoeBG-maintenance/source/CharacterScanPatch.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/CloseFollowLayoutVerification.cs",
-      "sha256": "8d921d36934f52709e16c14050de7ef10dd055253678edd6aed91e4d9eebaf9b"
+      "sha256": "8d921d36934f52709e16c14050de7ef10dd055253678edd6aed91e4d9eebaf9b",
+      "path": "PoeBG-maintenance/source/CloseFollowLayoutVerification.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/CloseFollowOptionsPatch.cs",
-      "sha256": "ae178d641db385a58436e37a329e91a5022038f826282e238c8d176fa1f66b1b"
+      "sha256": "ae178d641db385a58436e37a329e91a5022038f826282e238c8d176fa1f66b1b",
+      "path": "PoeBG-maintenance/source/CloseFollowOptionsPatch.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/CloseFollowOptionsTemplate.cs",
-      "sha256": "4d9330402cc9433f9a804ce6fed1737594f724f0c99de14c8f0edbd341f254fc"
+      "sha256": "4d9330402cc9433f9a804ce6fed1737594f724f0c99de14c8f0edbd341f254fc",
+      "path": "PoeBG-maintenance/source/CloseFollowOptionsTemplate.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/CloseFollowOptionsVerification.cs",
-      "sha256": "cb73f118ccd06c5991f6a8013215313ee0ca9b40558fae82f09a46319fcb3d28"
+      "sha256": "cb73f118ccd06c5991f6a8013215313ee0ca9b40558fae82f09a46319fcb3d28",
+      "path": "PoeBG-maintenance/source/CloseFollowOptionsVerification.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/CloseFollowPatch.cs",
-      "sha256": "1631d4b03cb29d1785840fadb4c06621797fe999c9f7e3b1d8500565939f54e0"
+      "sha256": "1631d4b03cb29d1785840fadb4c06621797fe999c9f7e3b1d8500565939f54e0",
+      "path": "PoeBG-maintenance/source/CloseFollowPatch.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/CloseFollowStabilityVerification.cs",
-      "sha256": "fb47212f6b285bd2d37ceb3513b953466a8ff55cbb3e232b68dcfd2ec805c472"
+      "sha256": "fb47212f6b285bd2d37ceb3513b953466a8ff55cbb3e232b68dcfd2ec805c472",
+      "path": "PoeBG-maintenance/source/CloseFollowStabilityVerification.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/CloseFollowTemplate.cs",
-      "sha256": "9633296f9d6f5057e5573957252df2d30e2b98f3b4a580aa2b96086449ee3141"
+      "sha256": "9633296f9d6f5057e5573957252df2d30e2b98f3b4a580aa2b96086449ee3141",
+      "path": "PoeBG-maintenance/source/CloseFollowTemplate.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/CloseFollowTerrainVerification.cs",
-      "sha256": "107862321f578676f229a5a4556a372bc5e2d7bb00f91e1b18dbd30ed4f86082"
+      "sha256": "107862321f578676f229a5a4556a372bc5e2d7bb00f91e1b18dbd30ed4f86082",
+      "path": "PoeBG-maintenance/source/CloseFollowTerrainVerification.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/CloseFollowVerification.cs",
-      "sha256": "f4719fcca38dbbd5b84536380ffc64e4e506795eb5524c5d201d6490ba9b83e6"
+      "sha256": "f4719fcca38dbbd5b84536380ffc64e4e506795eb5524c5d201d6490ba9b83e6",
+      "path": "PoeBG-maintenance/source/CloseFollowVerification.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/DataToolFixes.cs",
-      "sha256": "077eb3cbb5993dda6c2af2435ac5cdec3f1cda4da5ae47a740cb9a627023b3e0"
+      "sha256": "077eb3cbb5993dda6c2af2435ac5cdec3f1cda4da5ae47a740cb9a627023b3e0",
+      "path": "PoeBG-maintenance/source/DataToolFixes.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/FollowMoveInputPatch.cs",
-      "sha256": "0151f2378e1003866b6a9ee85c06019ed4f9c48933467e31e042afea8c739cf1"
+      "sha256": "0151f2378e1003866b6a9ee85c06019ed4f9c48933467e31e042afea8c739cf1",
+      "path": "PoeBG-maintenance/source/FollowMoveInputPatch.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/FollowMoveInputTemplate.cs",
-      "sha256": "be4ea0f12716fb3e072f5d2e60a5faa050921a7603b3c10aaf8841909917f010"
+      "sha256": "be4ea0f12716fb3e072f5d2e60a5faa050921a7603b3c10aaf8841909917f010",
+      "path": "PoeBG-maintenance/source/FollowMoveInputTemplate.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/FollowMoveInputVerification.cs",
-      "sha256": "0ef11d5f93d70ee04599cc873f1efaab05002045b3ba72b2db3a391951a47aae"
+      "sha256": "0ef11d5f93d70ee04599cc873f1efaab05002045b3ba72b2db3a391951a47aae",
+      "path": "PoeBG-maintenance/source/FollowMoveInputVerification.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/FontSafetyPatch.cs",
-      "sha256": "97dd088547b1bae5d0dfeff1a27323dfb4a4c339708d7b4500b33b257fabf439"
+      "sha256": "97dd088547b1bae5d0dfeff1a27323dfb4a4c339708d7b4500b33b257fabf439",
+      "path": "PoeBG-maintenance/source/FontSafetyPatch.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/FriendsUpdater.cs",
-      "sha256": "fb4e28b4891214b5745d50a556e43650a31dbd5e2a01cbac09804a52a1acaa7c"
+      "sha256": "9abcdf78635a326217284fd51c3bbb2854e9e3481886d957658f233bf100b47a",
+      "path": "PoeBG-maintenance/source/FriendsUpdater.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/GameplayFixes.cs",
-      "sha256": "50ff61ef7e7465f8c63ddb174c5567f035927a28cd735d9477c6e3cf42080f1c"
+      "sha256": "50ff61ef7e7465f8c63ddb174c5567f035927a28cd735d9477c6e3cf42080f1c",
+      "path": "PoeBG-maintenance/source/GameplayFixes.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/LegionRadarOptionsPatch.cs",
-      "sha256": "22d6488cfd7a00e88f0c1c3d0ddb57e0384b2d5f732a85d7dcd3cdd2dce61313"
+      "sha256": "22d6488cfd7a00e88f0c1c3d0ddb57e0384b2d5f732a85d7dcd3cdd2dce61313",
+      "path": "PoeBG-maintenance/source/LegionRadarOptionsPatch.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/LegionRadarOptionsTemplate.cs",
-      "sha256": "9d4ca4c000a17a144c88d4d154fdb1c476b5e54a80bdbfe6f745cc752568129c"
+      "sha256": "9d4ca4c000a17a144c88d4d154fdb1c476b5e54a80bdbfe6f745cc752568129c",
+      "path": "PoeBG-maintenance/source/LegionRadarOptionsTemplate.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/LegionRadarOptionsVerification.cs",
-      "sha256": "3bf37b3fb5af3b2bfd45c8bbb84aa6165d22808f1b8ad113d351dfd9e947aa6b"
+      "sha256": "3bf37b3fb5af3b2bfd45c8bbb84aa6165d22808f1b8ad113d351dfd9e947aa6b",
+      "path": "PoeBG-maintenance/source/LegionRadarOptionsVerification.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/LegionRadarPatch.cs",
-      "sha256": "dddcd91c540e6acfcd6cb498e56b53c445d2de8e689564e03ff3b1b6e6dc66cc"
+      "sha256": "dddcd91c540e6acfcd6cb498e56b53c445d2de8e689564e03ff3b1b6e6dc66cc",
+      "path": "PoeBG-maintenance/source/LegionRadarPatch.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/LegionRadarTemplate.cs",
-      "sha256": "f77812b52eaf588b33da4f0c35c79dfbf2a3ea117bb13b6681673ce4d7d86fc3"
+      "sha256": "f77812b52eaf588b33da4f0c35c79dfbf2a3ea117bb13b6681673ce4d7d86fc3",
+      "path": "PoeBG-maintenance/source/LegionRadarTemplate.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/LegionRadarVerification.cs",
-      "sha256": "2be88a0d98c612f5cf6942e10a68563f84303a4dbf1b90f18cb834b5bee74107"
+      "sha256": "2be88a0d98c612f5cf6942e10a68563f84303a4dbf1b90f18cb834b5bee74107",
+      "path": "PoeBG-maintenance/source/LegionRadarVerification.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/MemoryReadSupport.cs",
-      "sha256": "cbc784892ea80c75326f11ba90727e36703fe610f39a024c3995bff2d0535473"
+      "sha256": "cbc784892ea80c75326f11ba90727e36703fe610f39a024c3995bff2d0535473",
+      "path": "PoeBG-maintenance/source/MemoryReadSupport.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/PartyFollowPatch.cs",
-      "sha256": "deb0426fd3b7f7b40f232ced7e0f8242e83fde60fc0f48252f273110b73bd62d"
+      "sha256": "deb0426fd3b7f7b40f232ced7e0f8242e83fde60fc0f48252f273110b73bd62d",
+      "path": "PoeBG-maintenance/source/PartyFollowPatch.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/PartyFollowSupport.cs",
-      "sha256": "5a1ebc0019f0225a91c56ace9ac154ec7824b02841b0990ef6d984f77d865209"
+      "sha256": "5a1ebc0019f0225a91c56ace9ac154ec7824b02841b0990ef6d984f77d865209",
+      "path": "PoeBG-maintenance/source/PartyFollowSupport.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/Patch.cs",
-      "sha256": "0a37bb8419287e0272dc2b36042c1fa143b1e05f3b99582a4eb57c7792a89140"
+      "sha256": "cedcd6c7a928e859babc902e8a1f5a8e8a5096c2a756a8263023b3e614e95153",
+      "path": "PoeBG-maintenance/source/Patch.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/ReleasePublicKey.xml",
-      "sha256": "d355f07d1f2a877d0a248f5db50eb03bbfae6eadec3013071a242bd1d4914ebc"
+      "sha256": "d355f07d1f2a877d0a248f5db50eb03bbfae6eadec3013071a242bd1d4914ebc",
+      "path": "PoeBG-maintenance/source/ReleasePublicKey.xml"
     },
     {
-      "path": "PoeBG-maintenance/source/ServiceFixes.cs",
-      "sha256": "e3d0c15f5de2c0e4e435cc6a3eff5cddc1baedabafeb86086d64c628f51a5bc5"
+      "sha256": "e3d0c15f5de2c0e4e435cc6a3eff5cddc1baedabafeb86086d64c628f51a5bc5",
+      "path": "PoeBG-maintenance/source/ServiceFixes.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/UpdateExitFixes.cs",
-      "sha256": "c0c723bd4ff932d88ea9038974448aa4bcd646577fc89d36f6609a9cd413867f"
+      "sha256": "c0c723bd4ff932d88ea9038974448aa4bcd646577fc89d36f6609a9cd413867f",
+      "path": "PoeBG-maintenance/source/UpdateExitFixes.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/UpdateGuard.cs",
-      "sha256": "313c35ec9b442c644b514dc75a214a802e87d23bd1028c8911f05041913912aa"
+      "sha256": "a51f264631c4be64adfeea83a07e1ea651f11016c7b1d58ddacbc0bbb282acd2",
+      "path": "PoeBG-maintenance/source/UpdateGuard.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/UpdateLogCollector.cs",
-      "sha256": "72a7c0d127ac2dc6d12e0b05684c55916da7ea809d6443c2080559eda463e0ad"
+      "sha256": "72a7c0d127ac2dc6d12e0b05684c55916da7ea809d6443c2080559eda463e0ad",
+      "path": "PoeBG-maintenance/source/UpdateLogCollector.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/UpdateSupport.cs",
-      "sha256": "1a86cb43acec50fa5c725aca70eb98d52e23680a7a9a4954657ca2be7340c0f3"
+      "sha256": "e893f015101867fc4f518e99790c0e3221902a6941eb3fa48f9026d4c6daae21",
+      "path": "PoeBG-maintenance/source/UpdateSupport.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/UpdateSupportTests.cs",
-      "sha256": "d555842975bd1fe3bf778df2fc2741f67b8929d6697b2e7fa6e5615a524e1cdc"
+      "sha256": "d555842975bd1fe3bf778df2fc2741f67b8929d6697b2e7fa6e5615a524e1cdc",
+      "path": "PoeBG-maintenance/source/UpdateSupportTests.cs"
     },
     {
-      "path": "PoeBG-maintenance/source/Verify.cs",
-      "sha256": "f879f52e65fb2f3fbf261bf5cd9a0be4a8756792242869da5acf934be9a4e67b"
+      "sha256": "fd19beaae8584a47219656ea2c6cbaf3c6516335239370d0a2115e2c34a4b369",
+      "path": "PoeBG-maintenance/source/ValidatedUpdatePatch.cs"
     },
     {
-      "path": "Sounds/Beep.mp3",
-      "sha256": "cab6d10f0b0263f4c19d78f19026671836b5e609df8abe0f14d7341e644c6a18"
+      "sha256": "f879f52e65fb2f3fbf261bf5cd9a0be4a8756792242869da5acf934be9a4e67b",
+      "path": "PoeBG-maintenance/source/Verify.cs"
     },
     {
-      "path": "Sounds/TradeMsg.mp3",
-      "sha256": "bced6ee424121df80f79a3476b5cbdc5704c02b0d6ea9aa6a1f09ab7c9baa786"
+      "sha256": "cab6d10f0b0263f4c19d78f19026671836b5e609df8abe0f14d7341e644c6a18",
+      "path": "Sounds/Beep.mp3"
     },
     {
-      "path": "Sounds/Wow.mp3",
-      "sha256": "2f2993184277d29f35a490f34aaaddc505a8fd55b95a89b7e58d5a39455da52f"
+      "sha256": "bced6ee424121df80f79a3476b5cbdc5704c02b0d6ea9aa6a1f09ab7c9baa786",
+      "path": "Sounds/TradeMsg.mp3"
     },
     {
-      "path": "Tools/MapHack.exe",
-      "sha256": "5bfab4f9b9adfd183c08ad1d0674587b9a965d78b4cf2fcb53caf8f277c0eecd"
+      "sha256": "2f2993184277d29f35a490f34aaaddc505a8fd55b95a89b7e58d5a39455da52f",
+      "path": "Sounds/Wow.mp3"
     },
     {
-      "path": "Tools/MapHack.runtimeconfig.json",
-      "sha256": "89ad1ea5c9c20b6b266547ef27c0ae3840cab5642d3c2aedf06b7026245671dd"
+      "sha256": "5bfab4f9b9adfd183c08ad1d0674587b9a965d78b4cf2fcb53caf8f277c0eecd",
+      "path": "Tools/MapHack.exe"
     },
     {
-      "path": "Tools/oo2core_9_win64.dll",
-      "sha256": "4758c7901cbd68df1848b7afed48c1975ad59b509886c21b87c0e91d717446b5"
+      "sha256": "89ad1ea5c9c20b6b266547ef27c0ae3840cab5642d3c2aedf06b7026245671dd",
+      "path": "Tools/MapHack.runtimeconfig.json"
+    },
+    {
+      "sha256": "4758c7901cbd68df1848b7afed48c1975ad59b509886c21b87c0e91d717446b5",
+      "path": "Tools/oo2core_9_win64.dll"
     }
   ],
-  "notes": "修正5.6.7.6更新失敗：支援原版新舊POE2角色／狀態配置並保留原始數值，未知或混合配置仍停止安裝。保留隊伍下拉、跟隨、戰亂與個人設定。",
-  "sha256": "6d8b731548a2ce0328245b6dc01ba829a5c0ef3e0752ce21253ab3ab6b11b4e6"
+  "notes": "更新加速與保護：統一使用已驗證維護版，原版新版只通知；快取已核對更新包、安裝只解壓一次，相同驗證失敗版本暫停自動重試。保留設定、簽章、啟動檢查與還原。",
+  "size": 6789800,
+  "sha256": "71bfbad05a01fdba396573e29269444e906979aa892c70c72ab520f6dcd7ebdf"
 }

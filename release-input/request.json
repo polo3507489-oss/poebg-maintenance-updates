@@ -1,34 +1,34 @@
 {
+  "version": "2026.12.12.2",
+  "notes": "一般更新統一使用 GitHub 已驗證維護版；原版及原版更新器的新版本只通知，不再自動於使用者電腦重新處理。保留版本通知，視窗標題可顯示待驗證版本。更新包按完整性識別快取重用，安裝只解壓一次；相同版本與檔案驗證失敗後暫停自動重試，等修復版發布；網路暫時失敗不會永久封鎖版本。保留簽章、完整性與啟動檢查、備份、還原及個人設定。已通過18項加速/快取檢查、9項通知相容檢查、9項驗證失敗/成功安裝整合檢查、34項安裝/還原檢查及7572個方法JIT，使用者已確認啟動、功能及通知正常。核心仍為5.6.7.6。朋友開啟PoeBGFriendsUpdater.exe即可更新，首次安裝請下載完整朋友ZIP。確需手動重試可使用PoeBGFriendsUpdater.exe --retry。",
+  "mode": "publish",
+  "title": "更新加速與保護 — 維護版 2026.12.12.2",
   "schema": 1,
-  "notes": "修正原版5.6.7.6更新失敗：角色布局辨識現在支援原版新舊兩種POE2配置，保留新版原始數值，未知或混合配置仍會中止安裝並保留目前版本。保留POE1、POE2角色讀取、隊伍下拉選單、貼身跟隨、戰亂開關及原版更新通知。已通過7572個方法JIT、新舊配置及本機模擬指標鏈、5.6.7.1回歸、16項隊伍/選單與34項安裝/還原測試；實際遊戲功能仍需使用者確認。朋友開啟PoeBGFriendsUpdater.exe即可更新，Role、INI、勞工設定及功能開關保留；第一次安裝請下載完整朋友ZIP。",
   "assets": [
     {
-      "size": 6792030,
-      "name": "PoeBG-friends-autoupdate-2026.12.12.1.zip",
-      "sha256": "46be3232d72d90ca0b735d695f89f8c05a6423d5561930d0c06aa8f49db5d91e"
+      "name": "PoeBG-friends-autoupdate-2026.12.12.2.zip",
+      "size": 6791406,
+      "sha256": "bcef12d7eaf929c199d169335fac11813a801bb7919195c915a4445dcd31203f"
     },
     {
-      "size": 6790437,
       "name": "PoeBG-maintenance.zip",
-      "sha256": "6d8b731548a2ce0328245b6dc01ba829a5c0ef3e0752ce21253ab3ab6b11b4e6"
+      "size": 6789800,
+      "sha256": "71bfbad05a01fdba396573e29269444e906979aa892c70c72ab520f6dcd7ebdf"
     },
     {
-      "size": 13221,
       "name": "PoeBG-update-log-collector-1.1.0.zip",
+      "size": 13221,
       "sha256": "754f681f1c5eb75dad60cd83ee0ae065c299e546cf6e706b3f6d7bb1e499ceef"
     },
     {
-      "size": 14744,
       "name": "update.json",
-      "sha256": "9a17a16bc7e3aeeb6f85d6cd74a2746c29e7f7b4ee4cc0fbcdf471f1afe21e4e"
+      "size": 14947,
+      "sha256": "afbd7928bc35c06384aeb68ea18efb1d580d12aa2f12fefdff1fb829d061c957"
     },
     {
-      "size": 384,
       "name": "update.sig",
-      "sha256": "59e58a038bef6c9eee7b8d795880dc22b57d3866527040c3760a0fef4041f393"
+      "size": 384,
+      "sha256": "fedf8942445026ab38cf361bd5c434797c4c2bafb36622ea30549ea4bd9e07d1"
     }
-  ],
-  "title": "PoeBG 5.6.7.6 相容修復 — 維護版 2026.12.12.1",
-  "version": "2026.12.12.1",
-  "mode": "publish"
+  ]
 }
