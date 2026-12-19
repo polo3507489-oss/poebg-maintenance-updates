@@ -1,6 +1,8 @@
-name: Publish signed maintenance release
-
+name: Check upstream and publish signed maintenance release
+run-name: "PoeBG · upstream check · ${{ github.event_name }}"
 on:
+  schedule:
+    - cron: '17 */2 * * *'
   push:
     branches: [main]
     paths: ['release-input/**', 'scripts/**', '.github/workflows/publish.yml']
@@ -14,15 +16,49 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: windows-latest
+    timeout-minutes: 8
+    outputs:
+      publish: ${{ steps.decide.outputs.publish }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Compare upstream and staged core without running either
+        id: version
+        shell: pwsh
+        run: ./scripts/Check-Upstream.ps1
+      - name: Check whether the signed package is newer than Latest
+        id: decide
+        if: steps.version.outputs.matched == 'true'
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $plan = Get-Content ./release-input/request.json -Raw | ConvertFrom-Json
+          $tag = gh api "repos/$env:GITHUB_REPOSITORY/releases/latest" --jq .tag_name
+          if ($LASTEXITCODE -ne 0 -or $tag -notmatch '^v[0-9]+(\.[0-9]+){3}$') { throw 'Cannot confirm latest release' }
+          if ($plan.mode -eq 'publish' -and [version]$plan.version -gt [version]$tag.Substring(1)) {
+            ./scripts/Publish-Release.ps1 -VerifyOnly
+            'publish=true' >> $env:GITHUB_OUTPUT
+          } elseif ($plan.mode -eq 'smoke' -and $env:GITHUB_EVENT_NAME -ne 'schedule') {
+            'publish=true' >> $env:GITHUB_OUTPUT
+          }
   publish:
+    needs: check
+    if: needs.check.outputs.publish == 'true'
     runs-on: windows-latest
     timeout-minutes: 15
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
+      - name: Require matching upstream version and identical download mirrors
+        shell: pwsh
+        run: ./scripts/Check-Upstream.ps1 -RequireMatch
       - name: Verify signatures, upload all files, then publish
         shell: pwsh
         env:
